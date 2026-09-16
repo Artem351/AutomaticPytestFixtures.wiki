@@ -1,0 +1,1 @@
+To explore and benchmark combinations of OCR, classical ML, Computer Vision, and LLM techniques for digital document content recognition across multiple datasets, identifying the most effective pipeline for each type of document.
